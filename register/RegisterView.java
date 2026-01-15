@@ -111,7 +111,7 @@ public class RegisterView extends Frame{
         });
 
         logoIconLabel.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        logoIconLabel.setIcon(new javax.swing.ImageIcon(getClass().getResource("/image/CyberentLogo.png"))); // NOI18N
+        logoIconLabel.setIcon(new javax.swing.ImageIcon(getClass().getResource("/image/quickRentalsLogo.png"))); // NOI18N
 
         loginLabel.setFont(new java.awt.Font("Segoe UI", 0, 16)); // NOI18N
         loginLabel.setForeground(new java.awt.Color(204, 204, 204));

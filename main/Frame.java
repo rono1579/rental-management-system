@@ -10,7 +10,7 @@ public class Frame extends JFrame {
     public Frame(){
         try {
             // Try to load the icon image
-            java.net.URL imgUrl = getClass().getResource("../image/CyberentLogo.png");
+            java.net.URL imgUrl = getClass().getResource("../image/quickRentalsLogo.png");
             if (imgUrl != null) {
                 setIconImage(new ImageIcon(imgUrl).getImage());
             } else {

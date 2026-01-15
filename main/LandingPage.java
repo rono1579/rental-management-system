@@ -30,13 +30,13 @@ public class LandingPage extends Frame{
         rightPanel.setBackground(Color.PINK);
 
         logoLabel = new JLabel();
-        Image getImage = new ImageIcon(getClass().getResource("/image/CyberentLogo.png")).getImage();
+        Image getImage = new ImageIcon(getClass().getResource("/image/quickRentalsLogo.png")).getImage();
         Image scaledImg = getImage.getScaledInstance(250,250,Image.SCALE_SMOOTH);
         ImageIcon img = new ImageIcon(scaledImg);
         logoLabel.setIcon(img);
         logoLabel.setBounds(125, 90, 250, 250);
 
-        titleLabel = new JLabel("Cyberent Rental System");
+        titleLabel = new JLabel("quickRentals Rental System");
         Font fontStyle = new Font("SansSerif", Font.BOLD, 30);
         titleLabel.setFont(fontStyle);
         titleLabel.setForeground(Color.BLACK);

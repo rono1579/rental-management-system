@@ -103,7 +103,7 @@ public class Admin extends Account{
                 System.out.println("Sending Email....");
 
                 //send approved email to user with username and password
-                sendEmail("cyberent.mmu@gmail.com","ooadcyberent",account.getEmail(),"Cyberent Application","Welcome to Cyberent!\n"+"\nCongratulations! Your registration has been approved!\n"+
+                sendEmail("quickRentals.mmu@gmail.com","ooadquickRentals",account.getEmail(),"quickRentals Application","Welcome to quickRentals!\n"+"\nCongratulations! Your registration has been approved!\n"+
                 "\nHere are your username: " + account.getUsername() + " and password: " + account.getPassword() + ".");
                 
                 System.out.println("Email sent");
@@ -118,8 +118,8 @@ public class Admin extends Account{
             Statement statement = DatabaseConnection.getConnection().createStatement();
             //send request declined email
             System.out.println("Sending Email....");
-            sendEmail("cyberent.mmu@gmail.com","ooadcyberent",email, 
-            "Cyberent Application","We are sorry! Your registration has been declined.");
+            sendEmail("quickRentals.mmu@gmail.com","ooadquickRentals",email, 
+            "quickRentals Application","We are sorry! Your registration has been declined.");
             System.out.println("Email sent");
             //delete data
             String deleteQuery = "delete from registration where registration_id="+id;
@@ -204,7 +204,7 @@ public class Admin extends Account{
             //insert admin data into database
             //send new admin email with username and password if account created
             if(newAdmin.createAccount()){
-                sendEmail("cyberent.mmu@gmail.com","ooadcyberent",newAdmin.getEmail(),"Cyberent Admin","Welcome!\n"+"\nYou are now an admin of Cyberent.\n"+
+                sendEmail("quickRentals.mmu@gmail.com","ooadquickRentals",newAdmin.getEmail(),"quickRentals Admin","Welcome!\n"+"\nYou are now an admin of quickRentals.\n"+
                 "\nHere are your username: " + newAdmin.getUsername() + " and password: " + newAdmin.getPassword() + ".");
                 JOptionPane.showMessageDialog(null, "Created Successfully", "Admin account created", JOptionPane.INFORMATION_MESSAGE);
             }

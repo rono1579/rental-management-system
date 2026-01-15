@@ -7,7 +7,7 @@ DROP TABLE IF EXISTS `owner`;
 DROP TABLE IF EXISTS `tenant`;
 
 
-CREATE TABLE `cyberent`.`registration` (
+CREATE TABLE `quickRentals`.`registration` (
   `registration_id` int NOT NULL AUTO_INCREMENT,
     `registration_name` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
     `registration_phone` int NOT NULL,
@@ -18,7 +18,7 @@ CREATE TABLE `cyberent`.`registration` (
     UNIQUE KEY `registration_email_UNIQUE` (`registration_email`)
 );
 
-CREATE TABLE `cyberent`.`agent` (
+CREATE TABLE `quickRentals`.`agent` (
     `agent_id` int NOT NULL AUTO_INCREMENT,
     `agent_name` varchar(45) NOT NULL,
     `agent_phone` int NOT NULL,
@@ -32,7 +32,7 @@ CREATE TABLE `cyberent`.`agent` (
     UNIQUE KEY `agent_password_UNIQUE` (`agent_password`)
 );
 
-CREATE TABLE `cyberent`.`admin` (
+CREATE TABLE `quickRentals`.`admin` (
   `admin_id` int NOT NULL AUTO_INCREMENT,
     `admin_name` varchar(45) NOT NULL,
     `admin_phone` int NOT NULL,
@@ -47,7 +47,7 @@ CREATE TABLE `cyberent`.`admin` (
 );
 
 
-CREATE TABLE `cyberent`.`owner` (
+CREATE TABLE `quickRentals`.`owner` (
   `owner_id` int NOT NULL AUTO_INCREMENT,
     `owner_name` varchar(45) NOT NULL,
     `owner_phone` int NOT NULL,
@@ -62,7 +62,7 @@ CREATE TABLE `cyberent`.`owner` (
 );
 
 
-CREATE TABLE `cyberent`.`tenant` (
+CREATE TABLE `quickRentals`.`tenant` (
   `tenant_id` int NOT NULL AUTO_INCREMENT,
     `tenant_name` varchar(45) NOT NULL,
     `tenant_phone` int NOT NULL,
@@ -77,7 +77,7 @@ CREATE TABLE `cyberent`.`tenant` (
 );
 
 
-CREATE TABLE `cyberent`.`property` (
+CREATE TABLE `quickRentals`.`property` (
   `property_id` int NOT NULL AUTO_INCREMENT,
     `property_name` varchar(80) NOT NULL,
     `property_address` varchar(150) NOT NULL,
@@ -97,7 +97,7 @@ CREATE TABLE `cyberent`.`property` (
     CONSTRAINT `property_owner` FOREIGN KEY (`property_owner`) REFERENCES `owner` (`owner_id`)
 );
 
-CREATE TABLE `cyberent`.`facility` (
+CREATE TABLE `quickRentals`.`facility` (
   `property_ID` int NOT NULL AUTO_INCREMENT,
     `pool` tinyint NOT NULL,
     `parking` tinyint NOT NULL,

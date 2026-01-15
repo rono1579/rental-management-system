@@ -97,7 +97,7 @@ public class LoginPage extends Frame {
         errorLabel.setVisible(false);
 
         logoIconLabel.setHorizontalAlignment(SwingConstants.CENTER);
-        logoIconLabel.setIcon(new ImageIcon(getClass().getResource("/image/CyberentLogo.png")));
+        logoIconLabel.setIcon(new ImageIcon(getClass().getResource("/image/quickRentalsLogo.png")));
 
         registerLabel.setFont(new Font("Segoe UI", Font.PLAIN, 16));
         registerLabel.setForeground(new Color(204, 204, 204));
